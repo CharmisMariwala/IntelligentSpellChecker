@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Intelligent Spell Checker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Intelligent Spell Checker</h1>
+
+    <h3>Enter Text</h3>
+    <textarea id="inputText" rows="8" cols="70"
+        placeholder="Type your text here..."></textarea>
+
+    <br><br>
+
+    <button id="checkButton">Check Spelling</button>
+
+    <hr>
+
+    <h3>Original Text</h3>
+    <textarea id="originalText" rows="6" cols="70" readonly></textarea>
+
+    <br><br>
+
+    <h3>Corrected Text</h3>
+    <textarea id="correctedText" rows="6" cols="70" readonly></textarea>
+
+    <br><br>
+
+    <h3>Suggestions</h3>
+
+<select id="suggestionList">
+    <option>Select a suggestion</option>
+</select>
+
+<br><br>
+
+<button id="acceptButton">Accept Selected</button>
+
+<button id="keepButton">Keep Original</button>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
