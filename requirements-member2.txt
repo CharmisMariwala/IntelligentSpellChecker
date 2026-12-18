@@ -1,0 +1,2 @@
+pyspellchecker>=0.8.2
+wordfreq>=3.1.1
